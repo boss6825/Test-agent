@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:/Users/arpit/OneDrive/Desktop/projects/2026/Test-agent/leetcode-agent\" && python scraper/contest_scraper.py weekly-contest-492 2>&1)",
+      "Bash(cd \"C:/Users/arpit/OneDrive/Desktop/projects/2026/Test-agent/leetcode-agent\" && python utils/browser_setup.py 2>&1)"
+    ]
+  }
+}

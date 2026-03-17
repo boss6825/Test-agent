@@ -207,4 +207,7 @@ marimo/_lsp/
 __marimo__/
 
 #i added these 
-leetcode-agent-prompts.md
+leetcode-agent-v1-prompts.md
+
+.claude
+chromewebstore.google.com.cookies.json
